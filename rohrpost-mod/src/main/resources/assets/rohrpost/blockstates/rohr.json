@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rohrpost:block/rohr"
+    },
+    "facing=east": {
+      "model": "rohrpost:block/rohr",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "rohrpost:block/rohr",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "rohrpost:block/rohr",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "rohrpost:block/rohr",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "rohrpost:block/rohr",
+      "x": 90
+    }
+  }
+}

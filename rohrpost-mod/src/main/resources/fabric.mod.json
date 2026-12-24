@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rohrpost",
+  "version": "${version}",
+  "name": "Rohrpost",
+  "description": "Druckluftrohre f\u00fcr Items und Spieler.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.rohrpost.Rohrpost"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

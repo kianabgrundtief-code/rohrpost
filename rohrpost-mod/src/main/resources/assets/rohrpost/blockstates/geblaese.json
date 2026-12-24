@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rohrpost:block/geblaese"
+    },
+    "facing=east": {
+      "model": "rohrpost:block/geblaese",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "rohrpost:block/geblaese",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "rohrpost:block/geblaese",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "rohrpost:block/geblaese",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "rohrpost:block/geblaese",
+      "x": 90
+    }
+  }
+}
